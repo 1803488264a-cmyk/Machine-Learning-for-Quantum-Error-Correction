@@ -20,7 +20,7 @@ Open [Results.ipynb](Results.ipynb) in Jupyter from the repository root to explo
 
 ### AI assistance
 
-Ziqian Yang used ChatGPT to assist with experimental code generation and execution, output analysis, and figure preparation.
+ChatGPT was used to assist with experimental code generation and execution, output analysis, and figure preparation.
 
 ## Find an experiment
 
